@@ -1,0 +1,259 @@
+/* ========== RESPONSIVE STYLES ========== */
+
+/* Tablet and below */
+@media (max-width: 991px) {
+    .hero-title {
+        font-size: 3rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.2rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .navbar-collapse {
+        background: white;
+        padding: 1rem;
+        border-radius: 10px;
+        margin-top: 1rem;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .nav-link {
+        padding: 0.75rem 1rem !important;
+    }
+
+    .product-card {
+        margin-bottom: 2rem;
+    }
+
+    .pricing-card.featured {
+        transform: scale(1);
+        margin-bottom: 2rem;
+    }
+
+    .about-image {
+        margin-top: 2rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .hero-title {
+        font-size: 2.2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .hero-section {
+        height: auto;
+        min-height: 100vh;
+        padding: 8rem 0 4rem;
+    }
+
+    .section-title {
+        font-size: 1.75rem;
+    }
+
+    .hero-buttons .btn {
+        display: block;
+        width: 100%;
+        margin: 0.5rem 0 !important;
+    }
+
+    .search-box {
+        margin-bottom: 2rem;
+    }
+
+    .nav-pills {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    .nav-pills .nav-link {
+        font-size: 0.9rem;
+        padding: 0.5rem 1rem;
+        margin: 0.25rem;
+    }
+
+    .product-image {
+        height: 200px;
+    }
+
+    .gallery-item img {
+        height: 250px;
+    }
+
+    .pricing-card {
+        margin-bottom: 2rem;
+    }
+
+    .price .amount {
+        font-size: 2rem;
+    }
+
+    .review-card {
+        padding: 2rem 1rem;
+    }
+
+    .review-text {
+        font-size: 1rem;
+    }
+
+    .contact-info {
+        padding: 1rem;
+        margin-bottom: 2rem;
+    }
+
+    .info-item {
+        margin-bottom: 1.5rem;
+    }
+
+    #back-to-top {
+        width: 45px;
+        height: 45px;
+        bottom: 20px;
+        right: 20px;
+    }
+
+    .modal-body {
+        padding: 1.5rem 1rem;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 575px) {
+    .hero-title {
+        font-size: 1.8rem;
+    }
+
+    .hero-subtitle {
+        font-size: 0.9rem;
+    }
+
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+
+    .product-name {
+        font-size: 1.1rem;
+    }
+
+    .product-price {
+        font-size: 1.2rem;
+    }
+
+    .btn-brown,
+    .btn-outline-light {
+        padding: 0.6rem 1.5rem;
+        font-size: 0.9rem;
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .pricing-card h4 {
+        font-size: 1.5rem;
+    }
+
+    .combo-list li {
+        font-size: 0.9rem;
+    }
+
+    .review-avatar {
+        width: 80px;
+        height: 80px;
+    }
+
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* Landscape mobile */
+@media (max-width: 767px) and (orientation: landscape) {
+    .hero-section {
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+}
+
+/* Tablet landscape */
+@media (min-width: 768px) and (max-width: 991px) {
+    .product-card {
+        height: auto;
+    }
+
+    .gallery-item img {
+        height: 280px;
+    }
+}
+
+/* Large desktop */
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1320px;
+    }
+
+    .hero-title {
+        font-size: 4.5rem;
+    }
+
+    .section-title {
+        font-size: 3rem;
+    }
+}
+
+/* Print styles */
+@media print {
+    .navbar,
+    .hero-section,
+    #back-to-top,
+    .modal,
+    footer {
+        display: none;
+    }
+
+    .product-card,
+    .pricing-card {
+        break-inside: avoid;
+    }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+    .btn-brown {
+        border: 2px solid var(--white);
+    }
+
+    .product-card {
+        border: 2px solid var(--coffee-black);
+    }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi Tiết Sản Phẩm - Coffee Chill</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-coffee text-brown"></i>
+                <span class="ms-2 brand-text">Coffee Chill</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">Giới thiệu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lab.html">Lab thực hành</a></li>
+
+                    <li class="nav-item"><a class="nav-link" href="cart.html">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="badge bg-brown" id="cart-count">0</span>
+                    </a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-5">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Trang chủ</a></li>
+                    <li class="breadcrumb-item"><a href="menu.html">Menu</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Chi tiết sản phẩm</li>
+                </ol>
+            </nav>
+
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="product-detail-image">
+                        <img src="images/products/p1.jpg" 
+                             alt="Cappuccino" class="img-fluid rounded shadow-lg mb-3" id="main-image">
+                        
+                        <div class="row g-2">
+                            <div class="col-3">
+                                <img src="images/products/p2.jpg" 
+                                     alt="Thumb 1" class="img-fluid rounded thumbnail active" 
+                                     onclick="changeImage(this.src.replace('w=200&h=150', 'w=800&h=600'))">
+                            </div>
+                            <div class="col-3">
+                                <img src="images/products/p3.jpg" 
+                                     alt="Thumb 2" class="img-fluid rounded thumbnail"
+                                     onclick="changeImage(this.src.replace('w=200&h=150', 'w=800&h=600'))">
+                            </div>
+                            <div class="col-3">
+                                <img src="images/products/p4.jpg" 
+                                     alt="Thumb 3" class="img-fluid rounded thumbnail"
+                                     onclick="changeImage(this.src.replace('w=200&h=150', 'w=800&h=600'))">
+                            </div>
+                            <div class="col-3">
+                                <img src="images/products/p5.jpg" 
+                                     alt="Thumb 4" class="img-fluid rounded thumbnail"
+                                     onclick="changeImage(this.src.replace('w=200&h=150', 'w=800&h=600'))">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <h2 class="product-detail-name mb-3">Cappuccino</h2>
+                    
+                    <div class="product-rating mb-3">
+                        <i class="fas fa-star text-warning"></i>
+                        <i class="fas fa-star text-warning"></i>
+                        <i class="fas fa-star text-warning"></i>
+                        <i class="fas fa-star text-warning"></i>
+                        <i class="fas fa-star text-warning"></i>
+                        <span class="ms-2 text-muted">(4.8/5 - 234 đánh giá)</span>
+                    </div>
+
+                    <h3 class="text-brown mb-4">45.000đ</h3>
+
+                    <div class="product-description mb-4">
+                        <h5>Mô tả sản phẩm</h5>
+                        <p class="text-muted">
+                            Cappuccino là sự kết hợp hoàn hảo giữa espresso đậm đà, sữa tươi được đánh bông 
+                            mịn màng và một lớp foam mềm mại. Được pha chế theo công thức truyền thống của Ý, 
+                            mỗi tách Cappuccino tại Coffee Chill là một tác phẩm nghệ thuật, mang đến trải nghiệm 
+                            cà phê tinh tế và đẳng cấp.
+                        </p>
+                    </div>
+
+                    <div class="product-specs mb-4">
+                        <h5>Thông tin chi tiết</h5>
+                        <table class="table">
+                            <tr>
+                                <td><strong>Loại:</strong></td>
+                                <td>Cà phê Ý</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Size:</strong></td>
+                                <td>M (240ml) / L (360ml)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Nhiệt độ:</strong></td>
+                                <td>Nóng / Đá</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Caffeine:</strong></td>
+                                <td>Cao</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <div class="product-options mb-4">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Size:</label>
+                                <select class="form-select" id="product-size">
+                                    <option value="M">M (240ml) - 45.000đ</option>
+                                    <option value="L">L (360ml) - 55.000đ</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Nhiệt độ:</label>
+                                <select class="form-select" id="product-temp">
+                                    <option value="hot">Nóng</option>
+                                    <option value="ice">Đá</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-quantity mb-4">
+                        <label class="form-label">Số lượng:</label>
+                        <div class="input-group" style="max-width: 150px;">
+                            <button class="btn btn-outline-secondary" type="button" onclick="decreaseQty()">
+                                <i class="fas fa-minus"></i>
+                            </button>
+                            <input type="number" class="form-control text-center" value="1" min="1" id="quantity">
+                            <button class="btn btn-outline-secondary" type="button" onclick="increaseQty()">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-actions">
+                        <button class="btn btn-brown btn-lg me-2" onclick="addDetailToCart()">
+                            <i class="fas fa-cart-plus"></i> Thêm vào giỏ hàng
+                        </button>
+                        <button class="btn btn-outline-secondary btn-lg">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mt-5">
+                <div class="col-12">
+                    <h4 class="mb-4">Sản phẩm liên quan</h4>
+                    <div class="row">
+                        <div class="col-lg-3 col-md-6 mb-4">
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="images/products/latte.jpg" 
+                                         alt="Latte" class="img-fluid">
+                                </div>
+                                <div class="product-info">
+                                    <h5 class="product-name">Latte</h5>
+                                    <div class="product-rating mb-2">
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="far fa-star text-warning"></i>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="product-price">42.000đ</span>
+                                        <button class="btn btn-brown btn-sm" onclick="addToCart(4, 'Latte', 42000)">
+                                            <i class="fas fa-cart-plus"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 mb-4">
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="images/products/espresso.jpg" 
+                                         alt="Espresso" class="img-fluid">
+                                </div>
+                                <div class="product-info">
+                                    <h5 class="product-name">Espresso</h5>
+                                    <div class="product-rating mb-2">
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="product-price">35.000đ</span>
+                                        <button class="btn btn-brown btn-sm" onclick="addToCart(10, 'Espresso', 35000)">
+                                            <i class="fas fa-cart-plus"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 mb-4">
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="images/products/bacxiu.jpg" 
+                                         alt="Bạc Xỉu" class="img-fluid">
+                                </div>
+                                <div class="product-info">
+                                    <h5 class="product-name">Bạc Xỉu</h5>
+                                    <div class="product-rating mb-2">
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star-half-alt text-warning"></i>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="product-price">28.000đ</span>
+                                        <button class="btn btn-brown btn-sm" onclick="addToCart(9, 'Bạc Xỉu', 28000)">
+                                            <i class="fas fa-cart-plus"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer bg-dark text-white py-4">
+        <div class="container">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2024 Coffee Chill. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="btn btn-brown"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Product detail page specific functions
+        function changeImage(src) {
+            $('#main-image').attr('src', src);
+            $('.thumbnail').removeClass('active');
+            event.target.classList.add('active');
+        }
+
+        function increaseQty() {
+            const qty = $('#quantity');
+            qty.val(parseInt(qty.val()) + 1);
+        }
+
+        function decreaseQty() {
+            const qty = $('#quantity');
+            if (parseInt(qty.val()) > 1) {
+                qty.val(parseInt(qty.val()) - 1);
+            }
+        }
+
+        function addDetailToCart() {
+            const quantity = parseInt($('#quantity').val());
+            const size = $('#product-size').val();
+            const price = size === 'M' ? 45000 : 55000;
+            const name = `Cappuccino ${size}`;
+            
+            for (let i = 0; i < quantity; i++) {
+                addToCart(3, name, price);
+            }
+            
+            showNotification(`Đã thêm ${quantity} ${name} vào giỏ hàng!`);
+        }
+
+        // Thumbnail style
+        $('.thumbnail').on('click', function() {
+            $('.thumbnail').removeClass('active');
+            $(this).addClass('active');
+        });
+    </script>
+    <style>
+        .thumbnail {
+            cursor: pointer;
+            opacity: 0.6;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        .thumbnail:hover {
+            opacity: 1;
+        }
+        .thumbnail.active {
+            opacity: 1;
+            border: 2px solid var(--brown-primary);
+        }
+    </style>
+</body>
+</html>

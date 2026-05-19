@@ -1,0 +1,51 @@
+/* Coffee Chill - Lab page */
+
+#labs-grid{
+  padding: 0;
+}
+
+/* remove underline for links in this page */
+#labs-grid a,
+#labs-grid a:visited,
+#labs-grid a:hover{
+  text-decoration: none;
+}
+
+/* consistent two-row four-col feel on desktop */
+@media (min-width: 992px){
+  /* keep using bootstrap columns but force uniform grid spacing */
+  #labs-grid-row{
+    gap: 1.5rem;
+  }
+}
+
+/* “box” look for each lab card */
+#labs-grid .card{
+  background: rgba(255,255,255,0.96);
+  border-radius: 18px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.10);
+  border: 1px solid rgba(111,78,55,0.18) !important;
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+
+#labs-grid .card:hover{
+  transform: translateY(-8px);
+  box-shadow: 0 18px 45px rgba(0,0,0,0.14);
+  border-color: rgba(111,78,55,0.25);
+}
+
+#labs-grid .card-body{
+  padding: 1.15rem !important;
+}
+
+#labs-grid .card-title a{ color: #6F4E37 !important; }
+#labs-grid .card-text a{ color: #2C1810 !important; }
+
+#labs-grid .btn.btn-primary{
+  background: linear-gradient(135deg, #6F4E37, #4A3428) !important;
+  border: none !important;
+  width: auto !important;
+  padding-left: 1.1rem;
+  padding-right: 1.1rem;
+}
+

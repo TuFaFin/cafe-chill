@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Chill - Quán Cà Phê Hiện Đại</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-coffee text-brown"></i>
+                <span class="ms-2 brand-text">Coffee Chill</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Trang chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Giới thiệu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="lab.html">Lab thực hành</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#products">Sản phẩm</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#reviews">Đánh giá</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Liên hệ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cart.html">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="badge bg-brown" id="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8" data-aos="fade-up">
+                    <h1 class="hero-title">Coffee – Chill – Relax</h1>
+                    <p class="hero-subtitle">Thưởng thức cà phê theo phong cách riêng của bạn</p>
+
+                    <!-- Search Box -->
+                    <div class="search-box mb-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="input-group">
+                            <input type="text" class="form-control" id="search-input" placeholder="Tìm kiếm món yêu thích...">
+                            <button class="btn btn-brown" type="button" id="search-btn">
+                                <i class="fas fa-search"></i> Tìm kiếm
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+                        <a href="#products" class="btn btn-brown btn-lg me-3">
+                            <i class="fas fa-book-open"></i> Xem Menu
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-lg" data-bs-toggle="modal" data-bs-target="#bookingModal">
+                            <i class="fas fa-calendar-check"></i> Đặt Bàn Ngay
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h2 class="section-title">Về Chúng Tôi</h2>
+                    <p class="text-muted mb-4">
+                        Coffee Chill là không gian lý tưởng dành cho những ai yêu thích sự yên tĩnh,
+                        muốn tìm kiếm một góc nhỏ để thư giãn, làm việc hoặc học tập.
+                    </p>
+                    <p class="text-muted mb-4">
+                        Chúng tôi tự hào mang đến những ly cà phê được pha chế từ hạt cà phê nguyên chất,
+                        kết hợp với không gian ấm cúng, nhạc nhẹ nhàng và ánh sáng dịu dàng.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item mb-3">
+                            <i class="fas fa-check-circle text-brown"></i>
+                            <span class="ms-2">100% cà phê nguyên chất</span>
+                        </div>
+                        <div class="feature-item mb-3">
+                            <i class="fas fa-check-circle text-brown"></i>
+                            <span class="ms-2">Không gian học tập & làm việc</span>
+                        </div>
+                        <div class="feature-item mb-3">
+                            <i class="fas fa-check-circle text-brown"></i>
+                            <span class="ms-2">Wifi tốc độ cao miễn phí</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle text-brown"></i>
+                            <span class="ms-2">Phục vụ tận tâm 24/7</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="about-image">
+                        <img src="images/banner/about.jpg"
+                             alt="Coffee Shop" class="img-fluid rounded shadow-lg hover-zoom">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Menu Section -->
+    <section id="products" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title">Thực Đơn Đặc Biệt</h2>
+                <p class="text-muted">Khám phá những món đồ uống tuyệt vời của chúng tôi</p>
+            </div>
+
+            <!-- Category Tabs -->
+            <ul class="nav nav-pills justify-content-center mb-4" id="categoryTabs" data-aos="fade-up">
+                <li class="nav-item">
+                    <button class="nav-link active" data-category="all">Tất cả</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-category="coffee">☕ Cà phê</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-category="tea">🧋 Trà sữa</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-category="juice">🍹 Nước ép</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-category="cake">🥐 Bánh ngọt</button>
+                </li>
+            </ul>
+
+            <!-- Products Grid -->
+            <div class="row" id="products-grid">
+                <!-- Coffee Products -->
+                <div class="col-lg-3 col-md-6 mb-4 product-item" data-category="coffee" data-aos="fade-up">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/products/coffee-black.jpg"
+                                 alt="Cà phê đen" class="img-fluid">
+                            <div class="product-overlay">
+                                <button class="btn btn-light btn-sm" onclick="viewProduct(1)">
+                                    <i class="fas fa-eye"></i> Chi tiết
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Cà Phê Đen</h5>
+                            <div class="product-rating mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                            <p class="product-description">Cà phê đen đậm đà, nguyên chất</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">25.000đ</span>
+                                <button class="btn btn-brown btn-sm" onclick="addToCart(1, 'Cà Phê Đen', 25000)">
+                                    <i class="fas fa-cart-plus"></i> Thêm
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 product-item" data-category="coffee" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/products/coffee-milk.jpg"
+                                 alt="Cà phê sữa" class="img-fluid">
+                            <div class="product-overlay">
+                                <button class="btn btn-light btn-sm" onclick="viewProduct(2)">
+                                    <i class="fas fa-eye"></i> Chi tiết
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Cà Phê Sữa</h5>
+                            <div class="product-rating mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star-half-alt text-warning"></i>
+                            </div>
+                            <p class="product-description">Cà phê sữa đá truyền thống</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">30.000đ</span>
+                                <button class="btn btn-brown btn-sm" onclick="addToCart(2, 'Cà Phê Sữa', 30000)">
+                                    <i class="fas fa-cart-plus"></i> Thêm
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 product-item" data-category="coffee" data-aos="fade-up" data-aos-delay="200">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/products/cappucchino.jpg"
+                                 alt="Cappuccino" class="img-fluid">
+                            <div class="product-overlay">
+                                <button class="btn btn-light btn-sm" onclick="viewProduct(3)">
+                                    <i class="fas fa-eye"></i> Chi tiết
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Cappuccino</h5>
+                            <div class="product-rating mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                            <p class="product-description">Cappuccino Ý đậm đà</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">45.000đ</span>
+                                <button class="btn btn-brown btn-sm" onclick="addToCart(3, 'Cappuccino', 45000)">
+                                    <i class="fas fa-cart-plus"></i> Thêm
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 product-item" data-category="coffee" data-aos="fade-up" data-aos-delay="300">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/products/latte.jpg"
+                                 alt="Latte" class="img-fluid">
+                            <div class="product-overlay">
+                                <button class="btn btn-light btn-sm" onclick="viewProduct(4)">
+                                    <i class="fas fa-eye"></i> Chi tiết
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Latte</h5>
+                            <div class="product-rating mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="far fa-star text-warning"></i>
+                            </div>
+                            <p class="product-description">Latte mềm mịn, thơm ngon</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">42.000đ</span>
+                                <button class="btn btn-brown btn-sm" onclick="addToCart(4, 'Latte', 42000)">
+                                    <i class="fas fa-cart-plus"></i> Thêm
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tea Products -->
+                <div class="col-lg-3 col-md-6 mb-4 product-item" data-category="tea" data-aos="fade-up">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/products/trasuatranchau.jpg"
+                                 alt="Trà sữa" class="img-fluid">
+                            <div class="product-overlay">
+                                <button class="btn btn-light btn-sm" onclick="viewProduct(5)">
+                                    <i class="fas fa-eye"></i> Chi tiết
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Trà Sữa Trân Châu</h5>
+                            <div class="product-rating mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                            <p class="product-description">Trà sữa trân châu đường đen</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">35.000đ</span>
+                                <button class="btn btn-brown btn-sm" onclick="addToCart(5, 'Trà Sữa Trân Châu', 35000)">
+                                    <i class="fas fa-cart-plus"></i> Thêm
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 product-item" data-category="tea" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/products/espresso.jpg"
+                                 alt="Matcha" class="img-fluid">
+                            <div class="product-overlay">
+                                <button class="btn btn-light btn-sm" onclick="viewProduct(6)">
+                                    <i class="fas fa-eye"></i> Chi tiết
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Matcha Latte</h5>
+                            <div class="product-rating mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star-half-alt text-warning"></i>
+                            </div>
+                            <p class="product-description">Matcha Nhật Bản cao cấp</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">48.000đ</span>
+                                <button class="btn btn-brown btn-sm" onclick="addToCart(6, 'Matcha Latte', 48000)">
+                                    <i class="fas fa-cart-plus"></i> Thêm
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Juice Products -->
+                <div class="col-lg-3 col-md-6 mb-4 product-item" data-category="juice" data-aos="fade-up">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/products/sinhtobo.jpg"
+                                 alt="Sinh tố" class="img-fluid">
+                            <div class="product-overlay">
+                                <button class="btn btn-light btn-sm" onclick="viewProduct(7)">
+                                    <i class="fas fa-eye"></i> Chi tiết
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Sinh Tố Bơ</h5>
+                            <div class="product-rating mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                            <p class="product-description">Sinh tố bơ sánh mịn</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">38.000đ</span>
+                                <button class="btn btn-brown btn-sm" onclick="addToCart(7, 'Sinh Tố Bơ', 38000)">
+                                    <i class="fas fa-cart-plus"></i> Thêm
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cake Products -->
+                <div class="col-lg-3 col-md-6 mb-4 product-item" data-category="cake" data-aos="fade-up">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/products/tiramisu.jpg"
+                                 alt="Tiramisu" class="img-fluid">
+                            <div class="product-overlay">
+                                <button class="btn btn-light btn-sm" onclick="viewProduct(8)">
+                                    <i class="fas fa-eye"></i> Chi tiết
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Tiramisu</h5>
+                            <div class="product-rating mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                            <p class="product-description">Tiramisu Ý nguyên bản</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">55.000đ</span>
+                                <button class="btn btn-brown btn-sm" onclick="addToCart(8, 'Tiramisu', 55000)">
+                                    <i class="fas fa-cart-plus"></i> Thêm
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title">Không Gian Quán</h2>
+                <p class="text-muted">Khám phá không gian ấm cúng của chúng tôi</p>
+            </div>
+            <div class="row g-3">
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in">
+                    <div class="gallery-item">
+                        <img src="images/gallery/g1.jpg"
+                             alt="Gallery" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <p>Không gian chill</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="gallery-item">
+                        <img src="images/gallery/g2.jpg"
+                             alt="Gallery" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <p>Góc học tập</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="gallery-item">
+                        <img src="images/gallery/g3.jpg"
+                             alt="Gallery" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <p>Quầy bar</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing/Combo Section -->
+    <section id="pricing" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title">Combo Đặc Biệt</h2>
+                <p class="text-muted">Tiết kiệm hơn khi chọn combo</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up">
+                    <div class="pricing-card">
+                        <h4>Combo 2 Người</h4>
+                        <div class="price">
+                            <span class="amount">99.000đ</span>
+                            <span class="period">/ 2 người</span>
+                        </div>
+                        <ul class="combo-list">
+                            <li><i class="fas fa-check"></i> 2 Cà phê sữa</li>
+                            <li><i class="fas fa-check"></i> 2 Bánh ngọt</li>
+                            <li><i class="fas fa-check"></i> Wifi miễn phí</li>
+                        </ul>
+                        <button class="btn btn-brown w-100" data-bs-toggle="modal" data-bs-target="#orderModal">Chọn Ngay</button>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="pricing-card featured">
+                        <div class="badge-featured">Phổ biến</div>
+                        <h4>Combo Học Bài</h4>
+                        <div class="price">
+                            <span class="amount">65.000đ</span>
+                            <span class="period">/ người</span>
+                        </div>
+                        <ul class="combo-list">
+                            <li><i class="fas fa-check"></i> 1 Latte/Cappuccino</li>
+                            <li><i class="fas fa-check"></i> 1 Croissant</li>
+                            <li><i class="fas fa-check"></i> 4 giờ ngồi học</li>
+                            <li><i class="fas fa-check"></i> Ổ cắm điện</li>
+                        </ul>
+                        <button class="btn btn-brown w-100" data-bs-toggle="modal" data-bs-target="#orderModal">Chọn Ngay</button>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="pricing-card">
+                        <h4>Combo Cuối Tuần</h4>
+                        <div class="price">
+                            <span class="amount">149.000đ</span>
+                            <span class="period">/ 2 người</span>
+                        </div>
+                        <ul class="combo-list">
+                            <li><i class="fas fa-check"></i> 2 Đồ uống bất kỳ</li>
+                            <li><i class="fas fa-check"></i> 2 Bánh Tiramisu</li>
+                            <li><i class="fas fa-check"></i> 1 Snack nhỏ</li>
+                        </ul>
+                        <button class="btn btn-brown w-100" data-bs-toggle="modal" data-bs-target="#orderModal">Chọn Ngay</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title">Khách Hàng Nói Gì</h2>
+                <p class="text-muted">Những đánh giá chân thật từ khách hàng</p>
+            </div>
+            <div id="reviewsCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="review-card">
+                            <div class="review-avatar">
+                                <img src="images/avarta/1.jpg" alt="Customer">
+                            </div>
+                            <h5>Nguyễn Thị Lan</h5>
+                            <div class="review-rating mb-3">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                            <p class="review-text">
+                                "Quán cà phê tuyệt vời! Không gian rất ấm cúng và thích hợp để học bài.
+                                Nhân viên phục vụ nhiệt tình, đồ uống ngon. Mình sẽ quay lại!"
+                            </p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="review-card">
+                            <div class="review-avatar">
+                                <img src="images/avarta/2.jpg" alt="Customer">
+                            </div>
+                            <h5>Trần Văn Nam</h5>
+                            <div class="review-rating mb-3">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                            <p class="review-text">
+                                "Cà phê ngon, giá cả hợp lý. Wifi nhanh, có ổ cắm điện tiện lợi cho việc làm việc.
+                                Rất recommend cho các bạn sinh viên!"
+                            </p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="review-card">
+                            <div class="review-avatar">
+                                <img src="images/avarta/3.jpg" alt="Customer">
+                            </div>
+                            <h5>Phạm Minh Anh</h5>
+                            <div class="review-rating mb-3">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star-half-alt text-warning"></i>
+                            </div>
+                            <p class="review-text">
+                                "Không gian đẹp, view sống ảo lung linh. Đồ uống đa dạng, phù hợp cho cả team building.
+                                Sẽ giới thiệu cho bạn bè!"
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title">Liên Hệ Với Chúng Tôi</h2>
+                <p class="text-muted">Chúng tôi luôn sẵn sàng lắng nghe bạn</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 mb-4" data-aos="fade-right">
+                    <div class="contact-info">
+                        <div class="info-item mb-4">
+                            <i class="fas fa-map-marker-alt text-brown"></i>
+                            <div class="info-content">
+                                <h5>Địa chỉ</h5>
+                                <p>123 Nguyễn Huệ, Quận 1, TP.HCM</p>
+                            </div>
+                        </div>
+                        <div class="info-item mb-4">
+                            <i class="fas fa-phone text-brown"></i>
+                            <div class="info-content">
+                                <h5>Hotline</h5>
+                                <p>1900 xxxx</p>
+                            </div>
+                        </div>
+                        <div class="info-item mb-4">
+                            <i class="fas fa-envelope text-brown"></i>
+                            <div class="info-content">
+                                <h5>Email</h5>
+                                <p>contact@coffeechill.vn</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock text-brown"></i>
+                            <div class="info-content">
+                                <h5>Giờ mở cửa</h5>
+                                <p>7:00 AM - 11:00 PM (Hàng ngày)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4" data-aos="fade-left">
+                    <form id="contact-form" class="contact-form">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" id="name" name="name" placeholder="Họ và tên *" required>
+                            <div class="error-message" id="name-error"></div>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" id="email" name="email" placeholder="Email *" required>
+                            <div class="error-message" id="email-error"></div>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" id="message" name="message" rows="5" placeholder="Nội dung *" required></textarea>
+                            <div class="error-message" id="message-error"></div>
+                        </div>
+                        <button type="submit" class="btn btn-brown w-100">
+                            <i class="fas fa-paper-plane"></i> Gửi Tin Nhắn
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-3">
+                    <h5><i class="fas fa-coffee"></i> Coffee Chill</h5>
+                    <p class="text-muted">Không gian cà phê hiện đại - Nơi bạn có thể thư giãn, học tập và làm việc.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-tiktok fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-3">
+                    <h5>Liên kết nhanh</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-muted">Trang chủ</a></li>
+                        <li><a href="#about" class="text-muted">Giới thiệu</a></li>
+                        <li><a href="menu.html" class="text-muted">Menu</a></li>
+                        <li><a href="#contact" class="text-muted">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-3">
+                    <h5>Newsletter</h5>
+                    <p class="text-muted">Đăng ký để nhận thông tin khuyến mãi</p>
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="Email của bạn">
+                        <button class="btn btn-brown" type="button">Đăng ký</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-secondary">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2024 Coffee Chill. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="btn btn-brown">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Booking Modal -->
+    <div class="modal fade" id="bookingModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Đặt Bàn</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="booking-form">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" id="booking-name" placeholder="Họ và tên *" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="tel" class="form-control" id="booking-phone" placeholder="Số điện thoại *" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" id="booking-email" placeholder="Email *" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="datetime-local" class="form-control" id="booking-time" required>
+                        </div>
+                        <div class="mb-3">
+                            <select class="form-control" id="booking-guests" required>
+                                <option value="">Số người *</option>
+                                <option value="1">1 người</option>
+                                <option value="2">2 người</option>
+                                <option value="3-4">3-4 người</option>
+                                <option value="5+">5+ người</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" id="booking-note" rows="3" placeholder="Ghi chú"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-brown w-100">Xác Nhận Đặt Bàn</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Modal -->
+    <div class="modal fade" id="orderModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Đặt Món</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="order-form">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" id="order-name" placeholder="Họ và tên *" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="tel" class="form-control" id="order-phone" placeholder="Số điện thoại *" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" id="order-email" placeholder="Email *" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Chọn món:</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="coffee" id="check-coffee">
+                                <label class="form-check-label" for="check-coffee">Cà phê</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="tea" id="check-tea">
+                                <label class="form-check-label" for="check-tea">Trà sữa</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="cake" id="check-cake">
+                                <label class="form-check-label" for="check-cake">Bánh ngọt</label>
+                            </div>
+                            <div class="error-message" id="order-items-error"></div>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" id="order-note" rows="3" placeholder="Ghi chú"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-brown w-100">Xác Nhận Đặt Món</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+    <script src="js/validation.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>

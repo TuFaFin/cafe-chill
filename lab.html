@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <style>
+        body { font-family: 'Poppins', sans-serif !important; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Playfair Display', serif !important; }
+    </style>
+
+    <!-- Page styles (Lab section) -->
+    <style>
+        :root{
+            --lab-card-radius: 18px;
+        }
+        .lab-hero{
+            background: linear-gradient(135deg, rgba(111,78,55,0.12), rgba(245,230,211,0.75)), url('images/banner/hero.jpg');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .lab-hero::after{
+            content:"";
+            position:absolute;
+            inset:0;
+            background: rgba(44,24,16,0.55);
+        }
+        .lab-hero .lab-hero-content{
+            position: relative;
+            z-index: 1;
+        }
+        .lab-hero h1{
+            color:#fff;
+            font-weight:700;
+            text-shadow: 0 8px 30px rgba(0,0,0,0.35);
+            letter-spacing: 0.2px;
+        }
+        .lab-hero p{
+            color: rgba(255,255,255,0.9);
+            max-width: 720px;
+        }
+
+        .labs-grid-wrap{
+            padding: 3.5rem 0;
+        }
+
+        .lab-grid{
+            gap: 1.25rem;
+        }
+
+        .lab-card{
+            border: 1px solid rgba(111,78,55,0.12);
+            border-radius: var(--lab-card-radius);
+            background: #fff;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+            height: 100%;
+        }
+        .lab-card:hover{
+            transform: translateY(-8px);
+            box-shadow: 0 18px 45px rgba(0,0,0,0.14);
+            border-color: rgba(111,78,55,0.25);
+        }
+
+        .lab-card-top{
+            padding: 1.25rem 1.25rem 0.75rem;
+            background: linear-gradient(180deg, rgba(111,78,55,0.12), rgba(245,230,211,0));
+        }
+        .lab-card-icon{
+            width: 46px;
+            height: 46px;
+            border-radius: 14px;
+            background: rgba(111,78,55,0.10);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            color: var(--brown-primary, #6F4E37);
+            box-shadow: inset 0 0 0 1px rgba(111,78,55,0.12);
+        }
+
+        .lab-card-title{
+            margin-top: 0.9rem;
+            font-size: 1.15rem;
+            font-weight: 700;
+        }
+        .lab-card-title a{
+            text-decoration: none;
+            color: inherit;
+            transition: color 0.2s ease;
+        }
+        .lab-card-title a{
+            text-decoration: none;
+            color: inherit;
+            transition: color 0.2s ease;
+        }
+        .lab-card-title a:visited{
+            color: inherit;
+        }
+        .lab-card-title a:hover{
+            color: #6F4E37;
+            text-decoration: none;
+        }
+
+        /* remove underline for links in this page */
+        #labs-grid a,
+        #labs-grid a:visited{
+            text-decoration: none;
+        }
+        #labs-grid a:hover{
+            text-decoration: none;
+        }
+
+
+        .lab-card-body{
+            padding: 0 1.25rem 1.25rem;
+        }
+
+        .lab-links{
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        .lab-links li{
+            display:flex;
+            align-items:center;
+            gap: 0.6rem;
+            padding: 0.45rem 0;
+            border-bottom: 1px dashed rgba(111,78,55,0.18);
+        }
+        .lab-links li:last-child{ border-bottom: 0; }
+        .lab-links i{ color: var(--brown-primary, #6F4E37); font-size: 0.9rem; }
+        .lab-links a{
+            text-decoration:none;
+            color:#2C1810;
+            font-weight: 500;
+        }
+        .lab-links a:hover{ color:#6F4E37; }
+
+        .lab-card-footer{
+            padding: 0 1.25rem 1.25rem;
+        }
+        .lab-card-footer .btn{
+            border-radius: 999px;
+            padding: 0.7rem 1.1rem;
+            font-weight: 700;
+            width: 100%;
+        }
+
+        .section-badge{
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.25);
+            padding: 0.45rem 0.85rem;
+            border-radius: 999px;
+            color: #fff;
+            font-weight: 600;
+            backdrop-filter: blur(10px);
+        }
+        .section-badge i{ color: #FFD700; }
+
+        /* remove old bootstrap default look for this page */
+        #labs-grid .card{ border:0 !important; box-shadow:none !important; }
+        #labs-grid .card-body{ padding:0 !important; }
+
+        /* override with lab.css */
+        #labs-grid .card{ background: rgba(255,255,255,0.96); border-radius: var(--lab-card-radius); box-shadow: 0 12px 28px rgba(0,0,0,0.10) !important; border: 1px solid rgba(111,78,55,0.18) !important; }
+        #labs-grid .card-body{ padding: 1.15rem !important; }
+        #labs-grid .card-title a{ color: #6F4E37 !important; }
+        #labs-grid .card-text a{ color: #2C1810 !important; }
+        #labs-grid .btn.btn-primary{ background: linear-gradient(135deg, #6F4E37, #4A3428) !important; border: none !important; width: auto !important; }
+
+
+
+
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab thực hành - Coffee Chill</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/lab.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-coffee text-brown"></i>
+                <span class="ms-2 brand-text">Coffee Chill</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">Giới thiệu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="lab.html">Lab thực hành</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#products">Sản phẩm</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#contact">Liên hệ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cart.html">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="badge bg-brown" id="cart-count">0</span>
+                    </a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="lab-hero py-5" aria-label="Lab thực hành">
+        <div class="container lab-hero-content">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <span class="section-badge"><i class="fas fa-mug-hot"></i> Coffee Chill Lab</span>
+                    <h1 class="mt-3">Bộ sưu tập Lab thực hành</h1>
+                    <p class="mt-3 mb-0">Danh sách các bài thực hành theo từng chủ đề. Chọn lab để xem chi tiết phần bài làm và ví dụ.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="labs-grid-wrap" id="labs-grid">
+        <div class="container">
+          <div class="row g-4 lab-grid" id="labs-grid-row">
+            <div class="col-lg-3 col-md-6 col-6 mt-3">
+              <div class="card h-100">
+                <div class="card-body d-flex flex-column justify-content-between">
+                    <div>
+                        <h5 class="card-title"><a href="Lab01/">Lab01: HTML</a></h5>
+                        <p class="card-text"><a href="Lab01/lab1_bai3.html">Lab1_3</a></p>
+                        <p class="card-text"><a href="Lab01/lab1_bai4.html">Lab1_4</a></p>
+                    </div>
+                  <a href="Lab01/" class="btn btn-primary">Xem chi tiết</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-6 mt-3">
+              <div class="card h-100">
+                <div class="card-body  d-flex flex-column justify-content-between">
+                    <div>
+                        <h5 class="card-title"><a href="Lab02/">Lab02: Table & List</a></h5>
+                        <p class="card-text"><a href="Lab02/lab02_bai1.html">Lab2_1</a></p>
+                        <p class="card-text"><a href="Lab02/lab02_bai2.html">Lab2_2</a></p>
+                        <p class="card-text"><a href="Lab02/Vi_du_Lab01/lab02_bai3.html">Lab2_3</a></p>
+                    </div>
+                  <a href="Lab02/" class="btn btn-primary">Xem chi tiết</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-6 mt-3">
+              <div class="card h-100">
+                <div class="card-body  d-flex flex-column justify-content-between">
+                    <div>
+                        <h5 class="card-title"><a href="Lab03/">Lab03: Frame & Form</a></h5>
+                        <p class="card-text"><a href="Lab03/Vi_du_Lab01/lab03_bai1.html">Lab3_1</a></p>
+                        <p class="card-text"><a href="Lab03/Vi_du_Lab01/lab03_bai2.html">Lab3_2</a></p>
+                        <p class="card-text"><a href="Lab03/Vi_du_Lab01/lab03_bai3.html">Lab3_3</a></p>
+                    </div>
+                  <a href="Lab03/" class="btn btn-primary">Xem chi tiết</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-6 mt-3">
+              <div class="card h-100">
+                <div class="card-body  d-flex flex-column justify-content-between">
+                    <div>
+                        <h5 class="card-title"><a href="Lab04/">Lab04: CSS cơ bản</a></h5>
+                        <p class="card-text"><a href="Lab04/Vi_du/lab04_bai1.html">Lab4_1</a></p>
+                        <p class="card-text"><a href="Lab04/Vi_du/lab04_bai2.html">Lab4_2</a></p>
+                        <p class="card-text"><a href="Lab04/Vi_du/lab04_bai3.html">Lab4_3</a></p>
+                    </div>
+                  <a href="Lab04/" class="btn btn-primary">Xem chi tiết</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-6 mt-3">
+              <div class="card h-100">
+                <div class="card-body  d-flex flex-column justify-content-between">
+                    <div>
+                        <h5 class="card-title"><a href="Lab05/">Lab05: Các thuộc tính CSS</a></h5>
+                        <p class="card-text"><a href="Lab05/Vi_du/lab05_menu.html">Lab5_1</a></p>
+                        <p class="card-text"><a href="Lab05/Bai_2/index.html">Lab5_2</a></p>
+                        <p class="card-text"><a href="Lab05/Bai_2/lab05_bai3.html">Lab5_3</a></p>
+						<p class="card-text"><a href="Lab05/Bai_4/lab05_bai4.html">Lab5_4</a></p>
+                    </div>
+                  <a href="Lab05/" class="btn btn-primary">Xem chi tiết</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-6 mt-3">
+              <div class="card h-100">
+                <div class="card-body  d-flex flex-column justify-content-between">
+                    <div>
+                        <h5 class="card-title"><a href="Lab06/">Lab06: Xây dựng layout responsive bằng CSS</a></h5>
+                        <p class="card-text"><a href="Lab06/Bai_1/index.html">Lab6_1</a></p>
+                        <p class="card-text"><a href="Lab06/Bai_2_Minh_hoa_layout/lab06_Bai2.html">Lab6_2</a></p>
+                        <p class="card-text"><a href="Lab06/Bai_2_Minh_hoa_layout/lab06_Bai3.html">Lab6_3</a></p>
+                    </div>
+                  <a href="Lab06/" class="btn btn-primary">Xem chi tiết</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-6 mt-3">
+              <div class="card h-100">
+                <div class="card-body  d-flex flex-column justify-content-between">
+                    <div>
+                        <h5 class="card-title"><a href="Lab07/">Lab07: Javascript</a></h5>
+                        <p class="card-text"><a href="Lab07/Vi_du/index.html">Lab7_1</a></p>
+                        <p class="card-text"><a href="Lab07/demo_bai_2/index.html">Lab7_2</a></p>
+                    </div>
+                  <a href="Lab07/" class="btn btn-primary">Xem chi tiết</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-6 mt-3">
+              <div class="card h-100">
+                <div class="card-body  d-flex flex-column justify-content-between">
+                    <div>
+                        <h5 class="card-title"><a href="Lab08/">Lab08: Javascript nâng cao</a></h5>
+                        <p class="card-text"><a href="Lab08/lab08_slider.html">Lab8_1</a></p>
+                        <p class="card-text"><a href="Lab08/lab08_slider_auto.html">Lab8_2</a></p>
+                        <p class="card-text"><a href="Lab08/lab08_json.html">Lab8_3</a></p>
+                    </div>
+                  <a href="Lab08/" class="btn btn-primary">Xem chi tiết</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-3">
+                    <h5><i class="fas fa-coffee"></i> Coffee Chill</h5>
+                    <p class="text-muted">Không gian cà phê hiện đại - Nơi bạn có thể thư giãn, học tập và làm việc.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-tiktok fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-3">
+                    <h5>Liên kết nhanh</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-muted">Trang chủ</a></li>
+                        <li><a href="#about" class="text-muted">Giới thiệu</a></li>
+                        <li><a href="menu.html" class="text-muted">Menu</a></li>
+                        <li><a href="#contact" class="text-muted">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-3">
+                    <h5>Newsletter</h5>
+                    <p class="text-muted">Đăng ký để nhận thông tin khuyến mãi</p>
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="Email của bạn">
+                        <button class="btn btn-brown" type="button">Đăng ký</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-secondary">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2024 Coffee Chill. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
